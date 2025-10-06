@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1759396772906,
+    "email": "user_1759396772179@example.com",
+    "password": "$2b$10$B9AF5UlnmzQJzALvcBEVeOi5urphXW5r.MsrUSQM6mI7MiD0hgRby",
+    "age": 25,
+    "createdAt": "2025-10-02T09:19:32.906Z"
+  },
+  {
+    "id": 1759399011134,
+    "email": "max.ageev2002@mail.ru",
+    "password": "$2b$10$/X0PmeMa.uh9CiZl26f2K.nddJ2MgEbTVVqoUgxMZpCLQYHv.JrXq",
+    "age": 23,
+    "createdAt": "2025-10-02T09:56:51.134Z"
+  },
+  {
+    "id": 1759399172778,
+    "email": "maxZageev@mail.ru",
+    "password": "$2b$10$PitAjsUBm2qmaMi/Z1ZU5eNjIEx5MpmZv7QSKdKIdahOYf5.ZS3Iy",
+    "age": 11111111,
+    "createdAt": "2025-10-02T09:59:32.778Z"
+  },
+  {
+    "id": 1759408342292,
+    "email": "vfbvhfhhbvhbh@mail.ru",
+    "password": "$2b$10$Hx4Lr2j1fPxMKoGOlNk.lu1fntGXLKTYYl4vEx8iQYDzPBLGPqBNC",
+    "age": 4343,
+    "createdAt": "2025-10-02T12:32:22.292Z"
+  },
+  {
+    "id": 1759410794947,
+    "email": "max.ageev2002@yandex.ru",
+    "password": "$2b$10$/W3K6sw2D6PsMw0iX4AzeORQB9Q6docMQ5O6QNdeXFSzWmOTlXI9u",
+    "age": null,
+    "createdAt": "2025-10-02T13:13:14.947Z"
+  },
+  {
+    "id": 1759729768187,
+    "email": "mikropenis@ochko.sos",
+    "password": "$2b$10$2ttf6rgSWZAEFJBK1RBClO2koZLECQTodFEGSmLBVlzRRqBZ33z8O",
+    "age": 1,
+    "createdAt": "2025-10-06T05:49:28.187Z"
+  }
+]
